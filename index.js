@@ -197,7 +197,14 @@ export function makeSLS(str1, str2) {
  * canEnterClub(5, 5); // 1
  */
 export function canEnterClub(you, date) {
-  /* TODO */
+  //2 or less style ratings cant get in
+  if (you <= 2 || date <= 2) {
+    return 0;
+  } else if (you >= 8 || date >= 8 ) {
+    return 2;
+  } else {
+    return 1;
+  }
 }
 
 /**
