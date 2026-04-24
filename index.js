@@ -171,7 +171,12 @@ export function makeABBA(A, B) {
  * makeSLS("a", "abc"); // "aabca"
  */
 export function makeSLS(str1, str2) {
-  /* TODO */
+  //need to make a new str with str1 and str2, but put the longer str on the inside
+  if (str1.length < str2.length) {
+    return str1 + str2 + str1; // str1 is shorter
+  } else {
+    return str2 + str1 + str2; // str2 is shorter
+  }
 }
 
 /**
