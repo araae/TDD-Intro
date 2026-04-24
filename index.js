@@ -123,7 +123,14 @@ export function shareLastDigit(num1, num2) {
  * isColdAndHot(10, 50); // false
  */
 export function isColdAndHot(temp1, temp2) {
-  /* TODO */
+  // check if one temp is below 0 and the other is above 100
+  if (temp1 < 0 && temp2 > 100) {
+    return true;
+  } else if (temp1 > 100 && temp2 < 0) {
+    return true;
+  } else {
+    return false;
+  }
 }
 
 /**
