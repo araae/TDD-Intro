@@ -78,7 +78,12 @@ export function near100(n, distance) {
  * isMultiple35(7); // false
  */
 export function isMultiple35(n) {
-  /* TODO */
+  //check if n is divisible by 3 or 5
+  if (n % 3 === 0 || n % 5 === 0) {
+    return true;
+  } else {
+    return false;
+  }
 }
 
 /**
