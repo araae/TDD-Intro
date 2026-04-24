@@ -13,6 +13,7 @@ import {
   shouldAnswerPhone,
 } from "./index.js";
 
+// i need to ask about this, do i need to change it to the block i want each time? wont it be easier since the test runs it automatically?
 describe("sumDouble", function () {
   it("adds two different positive numbers", function () {
     expect(sumDouble(1, 2)).toBe(3);

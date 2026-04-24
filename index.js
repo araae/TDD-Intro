@@ -33,7 +33,12 @@ export function sumDouble(num1, num2) {
  * makes10(4, 4); // false
  */
 export function makes10(num1, num2) {
-  /* TODO */
+  // check if either number is 10 or if they add up to 10
+  if (num1 === 10 || num2 === 10 || num1 + num2 === 10) {
+    return true;
+  } else {
+    return false;
+  }
 }
 
 /**
