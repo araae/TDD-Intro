@@ -101,7 +101,12 @@ export function isMultiple35(n) {
  * shareLastDigit(10, 21); // false
  */
 export function shareLastDigit(num1, num2) {
-  /* TODO */
+  // check if num1 and num2 have the same last digit
+  if (num1 % 10 === num2 % 10) {
+    return true;
+  } else {
+    return false;
+  }
 }
 
 /**
