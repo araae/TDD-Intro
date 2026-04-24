@@ -57,12 +57,14 @@ export function makes10(num1, num2) {
  */
 export function near100(n, distance) {
   //check if n is within the distance of 100
-  if (Math.abs(100 <= n)) {
+  if (Math.abs(n - 100) <= distance) {
     return true;
   } else {
     return false;
   }
 }
+//for some reason i had the most issue with this one, had to ask for help but i understand it now
+
 
 /**
  * Hint: use the remainder operator (%)
