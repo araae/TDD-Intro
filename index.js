@@ -146,8 +146,12 @@ export function isColdAndHot(temp1, temp2) {
  * makeABBA("a", "b"); // "abba"
  */
 export function makeABBA(A, B) {
-  /* TODO */
+  //need to form a new string using string A and string b
+  const C = A + B + B + A;
+  return C;
 }
+//i wasnt sure if i should do this or `${A}${B}${B}${A}`
+
 
 /**
  * Returns a string of the form short+long+short, with the shorter string
