@@ -225,5 +225,12 @@ export function canEnterClub(you, date) {
  * shouldAnswerPhone(true, true, false); // true
  */
 export function shouldAnswerPhone(isMorning, isBoss, isAsleep) {
-  /* TODO */
+  //only answer the phone in the morning if boss is calling, always answer otherwisae unless asleep
+  if (isAsleep) {
+    return false;
+  } else if (isMorning && isBoss === false) {
+    return false;
+  } else {
+    return true;
+  }
 }
